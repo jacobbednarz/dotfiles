@@ -10,6 +10,8 @@ Plug in the YubiKey first. Once the dotfiles are linked, GitHub fetches go over
 SSH through gpg-agent, so expect a PIN prompt partway through.
 
 ```sh
+sudo -v
+xcode-select --install
 curl https://mise.run | sh
 ~/.local/bin/mise bootstrap --yes --from https://github.com/jacobbednarz/dotfiles.git --from-dir ~/src/dotfiles
 ```
