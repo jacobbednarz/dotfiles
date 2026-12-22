@@ -1,6 +1,6 @@
 "$schema" = "https://starship.rs/config-schema.json"
 
-format = "$directory$git_branch$aws$gcloud$kubernetes$character"
+format = "$directory$git_branch$aws$kubernetes$character"
 
 [line_break]
 disabled = true
